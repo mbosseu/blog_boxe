@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "publisher": "FFBoxe",
+      "title": "L’avant dernière marche pour Leonardo Mosquea ?",
+      "url": "https://www.ffboxe.com/lavant-derniere-marche-pour-leonardo-mosquea/",
+      "published_at": "2026-12-02T13:09:59+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
+      "title": "Sandy Messaoud veut créer la surprise",
+      "url": "https://www.ffboxe.com/sandy-messaoud-veut-creer-la-surprise/",
+      "published_at": "2026-12-02T12:58:17+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Bakary Samaké",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/bakary-samake_DN-202510310428.html",
+      "published_at": "2026-12-02T11:44:19+00:00"
+    },
+    {
       "publisher": "Boxemag",
       "title": "Le programme complet du combat Tyson Fury contre Anthony Joshua est dévoilé",
       "url": "https://boxemag.ouest-france.fr/boxe/le-programme-complet-du-combat-tyson-fury-contre-anthony-joshua-est-devoile/",
@@ -83,18 +101,6 @@
       "title": "Garcia se propose comme remplaçant de dernière minute pour affronter Liam Paro",
       "url": "https://boxemag.ouest-france.fr/boxe/garcia-se-propose-comme-remplacant-de-derniere-minute-pour-affronter-liam-paro/",
       "published_at": "2026-11-25T14:31:04+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Tyson Fury dévoile les deux combats qu’il souhaite disputer après son duel face à Anthony Joshua",
-      "url": "https://boxemag.ouest-france.fr/boxe/tyson-fury-devoile-les-deux-combats-quil-souhaite-disputer-apres-son-duel-face-a-anthony-joshua/",
-      "published_at": "2026-11-25T14:17:46+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Netflix annonce la date de sortie de “Fight for ’84”, drame sur la boxe olympique avec Jamie Foxx",
-      "url": "https://boxemag.ouest-france.fr/multimedia/cinema/netflix-annonce-la-date-de-sortie-de-fight-for-84-drame-sur-la-boxe-olympique-avec-jamie-foxx/",
-      "published_at": "2026-11-25T14:08:35+00:00"
     }
   ],
   "unavailable_feeds": []
