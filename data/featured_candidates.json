@@ -3,6 +3,12 @@
   "items": [
     {
       "publisher": "FFBoxe",
+      "title": "Clothilde Del-Ben s’est relancée",
+      "url": "https://www.ffboxe.com/clothilde-del-ben-sest-relancee/",
+      "published_at": "2026-12-02T15:07:42+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
       "title": "L’avant dernière marche pour Leonardo Mosquea ?",
       "url": "https://www.ffboxe.com/lavant-derniere-marche-pour-leonardo-mosquea/",
       "published_at": "2026-12-02T13:09:59+00:00"
@@ -18,6 +24,12 @@
       "title": "Bakary Samaké",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/bakary-samake_DN-202510310428.html",
       "published_at": "2026-12-02T11:44:19+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Floyd Mayweather – son prochain adversaire persiste : « Je vais le mettre K/O »",
+      "url": "https://lasueur.com/floyd-mayweather-son-prochain-adversaire-persiste-je-vais-le-mettre-k-o-01-12-2026",
+      "published_at": "2026-12-01T11:52:00+00:00"
     },
     {
       "publisher": "Boxemag",
@@ -78,30 +90,6 @@
       "title": "Kabayel vs Hysa : Quelle date, heure et chaine pour regarder le combat en direct ?",
       "url": "https://boxemag.ouest-france.fr/boxe/kabayel-vs-hysa-quelle-date-heure-et-chaine-pour-regarder-le-combat-en-direct/",
       "published_at": "2026-11-27T10:54:23+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Réglement et bulletin d'inscription du Challenge Jean-Claude Bouttier 2027",
-      "url": "https://www.ffboxe.com/reglement-et-bulletin-dinscription-du-challenge-jean-claude-bouttier-2027/",
-      "published_at": "2026-11-26T13:40:23+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Euro U23 : un bilan exceptionnel pour les Tricolores",
-      "url": "https://www.ffboxe.com/euro-u23-un-bilan-exceptionnel-pour-les-tricolores/",
-      "published_at": "2026-11-26T10:35:42+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Daniel Dubois affrontera Joseph Parker pour le titre WBO le 30 janvier à Manchester",
-      "url": "https://boxemag.ouest-france.fr/boxe/daniel-dubois-affrontera-joseph-parker-pour-le-titre-wbo-le-30-janvier-a-manchester/",
-      "published_at": "2026-11-25T20:50:29+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Garcia se propose comme remplaçant de dernière minute pour affronter Liam Paro",
-      "url": "https://boxemag.ouest-france.fr/boxe/garcia-se-propose-comme-remplacant-de-derniere-minute-pour-affronter-liam-paro/",
-      "published_at": "2026-11-25T14:31:04+00:00"
     }
   ],
   "unavailable_feeds": []
