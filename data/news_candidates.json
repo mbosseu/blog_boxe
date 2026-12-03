@@ -2,6 +2,12 @@
   "items": [
     {
       "publisher": "FFBoxe",
+      "title": "Clothilde Del-Ben s’est relancée",
+      "url": "https://www.ffboxe.com/clothilde-del-ben-sest-relancee/",
+      "published_at": "2026-12-02T15:07:42+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
       "title": "L’avant dernière marche pour Leonardo Mosquea ?",
       "url": "https://www.ffboxe.com/lavant-derniere-marche-pour-leonardo-mosquea/",
       "published_at": "2026-12-02T13:09:59+00:00"
@@ -89,18 +95,6 @@
       "title": "Euro U23 : un bilan exceptionnel pour les Tricolores",
       "url": "https://www.ffboxe.com/euro-u23-un-bilan-exceptionnel-pour-les-tricolores/",
       "published_at": "2026-11-26T10:35:42+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Daniel Dubois affrontera Joseph Parker pour le titre WBO le 30 janvier à Manchester",
-      "url": "https://boxemag.ouest-france.fr/boxe/daniel-dubois-affrontera-joseph-parker-pour-le-titre-wbo-le-30-janvier-a-manchester/",
-      "published_at": "2026-11-25T20:50:29+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Garcia se propose comme remplaçant de dernière minute pour affronter Liam Paro",
-      "url": "https://boxemag.ouest-france.fr/boxe/garcia-se-propose-comme-remplacant-de-derniere-minute-pour-affronter-liam-paro/",
-      "published_at": "2026-11-25T14:31:04+00:00"
     }
   ],
   "unavailable_feeds": []
