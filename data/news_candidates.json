@@ -25,6 +25,12 @@
       "published_at": "2026-12-02T11:44:19+00:00"
     },
     {
+      "publisher": "La Sueur",
+      "title": "Floyd Mayweather – son prochain adversaire persiste : « Je vais le mettre K/O »",
+      "url": "https://lasueur.com/floyd-mayweather-son-prochain-adversaire-persiste-je-vais-le-mettre-k-o-01-12-2026",
+      "published_at": "2026-12-01T11:52:00+00:00"
+    },
+    {
       "publisher": "Boxemag",
       "title": "Le programme complet du combat Tyson Fury contre Anthony Joshua est dévoilé",
       "url": "https://boxemag.ouest-france.fr/boxe/le-programme-complet-du-combat-tyson-fury-contre-anthony-joshua-est-devoile/",
@@ -89,12 +95,6 @@
       "title": "Réglement et bulletin d'inscription du Challenge Jean-Claude Bouttier 2027",
       "url": "https://www.ffboxe.com/reglement-et-bulletin-dinscription-du-challenge-jean-claude-bouttier-2027/",
       "published_at": "2026-11-26T13:40:23+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Euro U23 : un bilan exceptionnel pour les Tricolores",
-      "url": "https://www.ffboxe.com/euro-u23-un-bilan-exceptionnel-pour-les-tricolores/",
-      "published_at": "2026-11-26T10:35:42+00:00"
     }
   ],
   "unavailable_feeds": []
