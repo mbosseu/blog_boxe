@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "publisher": "RMC Sport",
+      "title": "Un boxeur polonais décède après un combat à mains nues",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/un-boxeur-polonais-decede-apres-un-combat-a-mains-nues_AV-202612060307.html",
+      "published_at": "2026-12-06T15:39:36+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Boxe: Benavidez détruit Cieslak pour le titre WBC des lourds-légers",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-benavidez-detruit-cieslak-pour-le-titre-wbc-des-lourds-legers_AV-202612060112.html",
+      "published_at": "2026-12-06T07:26:44+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
+      "title": "Leonardo Mosquea n'a pas tremblé",
+      "url": "https://www.ffboxe.com/leonardo-mosquea-na-pas-tremble/",
+      "published_at": "2026-12-05T23:39:54+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
+      "title": "Lucas Migotti n'a pas de successeur",
+      "url": "https://www.ffboxe.com/lucas-migotti-na-pas-de-successeur/",
+      "published_at": "2026-12-05T23:37:05+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
+      "title": "Sandy Messaoud s'incline aux points en Pologne",
+      "url": "https://www.ffboxe.com/sandy-messaoud-sincline-aux-points-en-pologne/",
+      "published_at": "2026-12-05T23:34:57+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Résultats des combats David Benavidez vs Michal Cieslak",
+      "url": "https://boxemag.ouest-france.fr/boxe/resultats-des-combats-david-benavidez-vs-michal-cieslak/",
+      "published_at": "2026-12-05T19:22:12+00:00"
+    },
+    {
       "publisher": "Boxemag",
       "title": "Résultats des combats Leonardo Mosquea vs Marko Calic",
       "url": "https://boxemag.ouest-france.fr/boxe/resultats-des-combats-leonardo-mosquea-vs-marko-calic/",
@@ -14,7 +50,7 @@
     },
     {
       "publisher": "Boxemag",
-      "title": "Résultats des combats du Zuffa Boxing 14 avec Ntwambé et Franck Mendy",
+      "title": "Résultats des combats du Zuffa Boxing 14 avec Ntambwé et Franck Mendy",
       "url": "https://boxemag.ouest-france.fr/boxe/resultats-des-combats-du-zuffa-boxing-14-avec-ntwambe-et-franck-mendy/",
       "published_at": "2026-12-04T16:48:52+00:00"
     },
@@ -89,12 +125,6 @@
       "title": "Un second sacre pour Hélène Lascombe",
       "url": "https://www.ffboxe.com/un-second-sacre-pour-helene-lascombe/",
       "published_at": "2026-11-29T17:34:11+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Résumé vidéo du combat Agit Kabayel vs Nelson Hysa",
-      "url": "https://boxemag.ouest-france.fr/boxe/resume-video-du-combat-agit-kabayel-vs-nelson-hysa/",
-      "published_at": "2026-11-29T08:05:52+00:00"
     }
   ],
   "unavailable_feeds": []
