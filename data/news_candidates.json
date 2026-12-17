@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "publisher": "Boxemag",
+      "title": "Cédric Doumbé avant Jake Paul : « Je n’ai jamais eu un combat facile comme celui-là, et de l’argent facile »",
+      "url": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-jake-paul-combat-facile-argent-facile/",
+      "published_at": "2026-12-17T07:00:50+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Bakary Samaké contre Ismael Flores en finalisation sur la carte Garcia-Lopez",
+      "url": "https://boxemag.ouest-france.fr/boxe/bakary-samake-contre-ismael-flores-en-finalisation-sur-la-carte-garcia-lopez/",
+      "published_at": "2026-12-17T06:50:04+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Tony Yoka vs Jarrell Miller : À quelle heure et sur quelle chaîne suivre le choc ?",
+      "url": "https://lasueur.com/tony-yoka-vs-jarrell-miller-a-quelle-heure-et-sur-quelle-chaine-suivre-le-choc-16-12-2026",
+      "published_at": "2026-12-16T15:00:00+00:00"
+    },
+    {
       "publisher": "La Sueur",
       "title": "Tony Yoka se confie avant son duel avec le numéro 1 mondial",
       "url": "https://lasueur.com/tony-yoka-se-confie-avant-son-duel-avec-le-numero-1-mondial-16-12-2026",
@@ -175,12 +193,6 @@
       "published_at": "2026-12-14T09:26:28+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Mayweather vs Matty Floyd annulé le 19 décembre, une nouvelle date est annoncée",
-      "url": "https://boxemag.ouest-france.fr/boxe/mayweather-matty-floyd-annule-19-decembre-reprogramme-2-janvier-bangkok/",
-      "published_at": "2026-12-13T21:43:22+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "Boxe: \"Le combat le plus important de ma carrière\", Tony Yoka affiche ses ambitions avant d’affronter l’Américain Jarrell Miller au Ghana",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-le-combat-le-plus-important-de-ma-carriere-tony-yoka-affiche-ses-ambitions-avant-d-affronter-l-americain-jarrell-miller-au-ghana_AV-202612130454.html",
@@ -197,12 +209,6 @@
       "title": "\"Ce qu'a fait le CIO n'est pas bien pour les droits de l'homme\": Imane Khelif fermement opposée aux tests de féminité aux Jeux olympiques",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/ce-qu-a-fait-le-cio-n-est-pas-bien-pour-les-droits-de-l-homme-imane-khelif-fermement-opposee-aux-tests-de-feminite-aux-jeux-olympiques_AV-202612130363.html",
       "published_at": "2026-12-13T17:11:22+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Résumé Video du combat Erislandy Lara contre Tim Tszyu",
-      "url": "https://boxemag.ouest-france.fr/boxe/resume-video-du-combat-erislandy-lara-contre-tim-tszyu/",
-      "published_at": "2026-12-13T07:50:51+00:00"
     },
     {
       "publisher": "RMC Sport",
@@ -271,12 +277,6 @@
       "published_at": "2026-12-12T07:40:09+00:00"
     },
     {
-      "publisher": "La Sueur",
-      "title": "Oleksandr Usyk annonce deux gros objectifs pour 2027",
-      "url": "https://lasueur.com/oleksandr-usyk-annonce-deux-gros-objectifs-pour-2027-12-12-2026",
-      "published_at": "2026-12-12T06:15:00+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "Boxe: Joshua remporte le \"combat de la décennie\" face à Fury dans un choc qui a déçu",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-tyson-fury-anthony-joshua-suivez-en-live-le-grand-combat-de-boxe-a-cardiff_LN-202612110664.html",
@@ -335,18 +335,6 @@
       "title": "Fury-Joshua: combat tardif, dérogations pour la vente d'alcool et voisins inquiets... Cardiff face au risque d'une beuverie nocturne",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/fury-joshua-combat-tardif-derogations-pour-la-vente-d-alcool-et-voisins-inquiets-cardiff-face-au-risque-d-une-beuverie-nocturne_AN-202612100592.html",
       "published_at": "2026-12-10T14:40:02+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Les deux grands ennemis de la boxe mondiale: \"Ferme ta gueule et retourne bosser\", l'échange ultra-tendu entre Dana White et Eddie Hearn avant le combat Fury-Joshua",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/les-deux-grands-ennemis-de-la-boxe-mondiale-ferme-ta-gueule-et-retourne-bosser-ultra-tendu-entre-dana-white-et-eddie-hearn-avant-le-combat-fury-joshua_AV-202612100505.html",
-      "published_at": "2026-12-10T12:29:23+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Fury-Joshua: quand le son d'un film porno se déclenche en plein milieu de la conférence de presse",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/fury-joshua-quand-le-son-d-un-film-porno-se-declenche-en-plein-milieu-de-la-conference-de-presse_AV-202612090836.html",
-      "published_at": "2026-12-09T19:36:15+00:00"
     }
   ],
   "unavailable_feeds": []
