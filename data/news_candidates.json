@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "publisher": "Boxemag",
+      "title": "Alistair Overeem a un nouvel adversaire pour la carte Jake Paul vs Cedric Doumbe",
+      "url": "https://boxemag.ouest-france.fr/boxe/alistair-overeem-a-un-nouvel-adversaire-pour-la-carte-jake-paul-vs-cedric-doumbe/",
+      "published_at": "2026-12-17T18:55:58+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Itauma vs Makhmudov : la carte complète de la soirée du 6 février à Londres dévoilée",
+      "url": "https://boxemag.ouest-france.fr/boxe/itauma-vs-makhmudov-carte-complete-soiree-6-fevrier-londres/",
+      "published_at": "2026-12-17T18:40:20+00:00"
+    },
+    {
       "publisher": "FFBoxe",
       "title": "Retour victorieux pour Imane Khelif",
       "url": "https://www.ffboxe.com/retour-victorieux-pour-imane-khelif/",
@@ -181,22 +193,10 @@
       "published_at": "2026-12-15T05:50:00+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Moses Itauma fera son prochain combat contre Arslanbek Makhmudov le 6 février",
-      "url": "https://boxemag.ouest-france.fr/boxe/moses-itauma-fera-son-prochain-combat-contre-arslanbek-makhmudov-le-6-fevrier/",
-      "published_at": "2026-12-14T14:18:32+00:00"
-    },
-    {
       "publisher": "FFBoxe",
       "title": "Béchelgui Bahi nous a quittés",
       "url": "https://www.ffboxe.com/bechelgui-bahi-nous-a-quittes/",
       "published_at": "2026-12-14T11:27:21+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Imane Khelif vs Elsa Hemat : les résultats complets de la soirée",
-      "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/imane-khelif-vs-elsa-hemat-resultats-complets-soiree/",
-      "published_at": "2026-12-14T09:26:28+00:00"
     },
     {
       "publisher": "RMC Sport",
@@ -317,12 +317,6 @@
       "title": "Michel Soro a toujours la flamme",
       "url": "https://www.ffboxe.com/michel-soro-a-toujours-la-flamme/",
       "published_at": "2026-12-10T20:32:47+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: un mois après sa naissance, Anthony Joshua n'a toujours pas vu sa fille",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-un-mois-apres-sa-naissance-anthony-joshua-n-a-toujours-pas-vu-sa-fille_AV-202612100784.html",
-      "published_at": "2026-12-10T18:25:17+00:00"
     }
   ],
   "unavailable_feeds": []
