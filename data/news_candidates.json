@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "publisher": "FFBoxe",
+      "title": "Retour victorieux pour Imane Khelif",
+      "url": "https://www.ffboxe.com/retour-victorieux-pour-imane-khelif/",
+      "published_at": "2026-12-17T16:55:25+00:00"
+    },
+    {
       "publisher": "Boxemag",
       "title": "Cédric Doumbé avant Jake Paul : « Je n’ai jamais eu un combat facile comme celui-là, et de l’argent facile »",
       "url": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-jake-paul-combat-facile-argent-facile/",
@@ -317,18 +323,6 @@
       "title": "Boxe: un mois après sa naissance, Anthony Joshua n'a toujours pas vu sa fille",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-un-mois-apres-sa-naissance-anthony-joshua-n-a-toujours-pas-vu-sa-fille_AV-202612100784.html",
       "published_at": "2026-12-10T18:25:17+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Fury-Joshua : \"Ils vont se mettre une belle tannée\" s'impatiente Moscato",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/video-fury-joshua-ils-vont-se-mettre-une-belle-tannee-s-impatiente-moscato_VN-202612100684.html",
-      "published_at": "2026-12-10T16:46:56+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Streaming Tyson Fury vs Anthony Joshua : comment regarder le combat de boxe en direct ce vendredi ?",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/streaming-tyson-fury-vs-anthony-joshua-comment-regarder-le-combat-de-boxe-en-direct-ce-vendredi_AN-202612100649.html",
-      "published_at": "2026-12-10T16:30:00+00:00"
     }
   ],
   "unavailable_feeds": []
