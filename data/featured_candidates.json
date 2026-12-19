@@ -2,6 +2,54 @@
   "instance": "featured",
   "items": [
     {
+      "publisher": "Boxemag",
+      "title": "Résultats Cacace vs Ball : Anthony Cacace défend son titre WBA Super des super-plumes à Belfast",
+      "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/resultats-cacace-ball-titre-wba-super-super-plumes-belfast/",
+      "published_at": "2026-12-19T08:00:27+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Haney vs Paro : quelle heure, quelle chaîne pour regarder le combat en direct ?",
+      "url": "https://boxemag.ouest-france.fr/boxe/haney-paro-quelle-heure-quelle-chaine-regarder-combat-direct-dazn/",
+      "published_at": "2026-12-19T07:07:54+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Miller vs Yoka : quelle heure, quelle chaîne pour regarder le combat en direct ?",
+      "url": "https://boxemag.ouest-france.fr/boxe/miller-yoka-quelle-heure-quelle-chaine-regarder-combat-direct-dazn/",
+      "published_at": "2026-12-19T06:51:47+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Floyd Mayweater mise une somme colossale sur Cédric Doumbé",
+      "url": "https://lasueur.com/floyd-mayweater-mise-somme-colossale-cedric-doumbe-19-12-2026",
+      "published_at": "2026-12-19T06:30:00+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Vidéo: Double altercation entre Jarrell Miller et Tony Yoka lors de la dernière conférence de presse avant leur combat",
+      "url": "https://boxemag.ouest-france.fr/boxe/video-double-altercation-entre-jarrell-miller-et-tony-yoka-lors-de-la-derniere-conference-de-presse-avant-leur-combat/",
+      "published_at": "2026-12-19T05:54:19+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Résultats des combats Haney vs Paro : unification WBO et IBF des poids welters à San Francisco",
+      "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/resultats-haney-paro-unification-wbo-ibf-poids-welters/",
+      "published_at": "2026-12-19T05:45:03+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
+      "title": "Abderrahmane Cherragi battu en Italie",
+      "url": "https://www.ffboxe.com/abderrahmane-cherragi-battu-en-italie/",
+      "published_at": "2026-12-18T22:53:00+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
+      "title": "Tony Yoka à quitte ou double",
+      "url": "https://www.ffboxe.com/tony-yoka-a-quitte-ou-double/",
+      "published_at": "2026-12-18T22:52:47+00:00"
+    },
+    {
       "publisher": "FFBoxe",
       "title": "Dylan Paré-Lemonnier aura fort à faire",
       "url": "https://www.ffboxe.com/dylan-pare-lemonnier-aura-fort-a-faire/",
@@ -66,6 +114,12 @@
       "title": "Bakary Samaké contre Ismael Flores en finalisation sur la carte Garcia-Lopez",
       "url": "https://boxemag.ouest-france.fr/boxe/bakary-samake-contre-ismael-flores-en-finalisation-sur-la-carte-garcia-lopez/",
       "published_at": "2026-12-17T06:50:04+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Martin Bakole lance un avertissement à Tony Yoka",
+      "url": "https://lasueur.com/martin-bakole-lance-avertissement-tony-yoka-16-12-2026",
+      "published_at": "2026-12-16T20:15:00+00:00"
     },
     {
       "publisher": "La Sueur",
@@ -182,18 +236,6 @@
       "published_at": "2026-12-15T17:26:06+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Jake Paul se moque de Fury et Joshua les révélations d’audience sur Netflix : « C’est moi le vrai propriétaire »",
-      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-reagit-audience-netflix-fury-joshua-21-millions-33-millions/",
-      "published_at": "2026-12-15T17:23:40+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Tony Yoka avant Jarrell Miller : « Le combat le plus important de ma carrière »",
-      "url": "https://boxemag.ouest-france.fr/boxe/tony-yoka-jarrell-miller-combat-plus-important-carriere-citations/",
-      "published_at": "2026-12-15T16:45:02+00:00"
-    },
-    {
       "publisher": "FFBoxe",
       "title": "Michel Soro perd son titre IBO",
       "url": "https://www.ffboxe.com/michel-soro-perd-son-titre-ibo/",
@@ -204,24 +246,6 @@
       "title": "Joshua vs Fury : les chiffres tombent et il y a une surprise",
       "url": "https://lasueur.com/joshua-vs-fury-chiffres-tombent-et-il-y-a-une-surprise-15-12-2026",
       "published_at": "2026-12-15T14:45:00+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Imane Khelif vs Elsa Hemat : comment regarder le combat en direct sur PunchTime TV",
-      "url": "https://boxemag.ouest-france.fr/boxe/imane-khelif-elsa-hemat-comment-regarder-direct-punchtime-tv/",
-      "published_at": "2026-12-15T13:27:21+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Jake Paul lance les hostilités face à Cédric Doumbé : « C’est une personne avec un très faible QI »",
-      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-cedric-doumbe-tres-faible-qi-video-dazn/",
-      "published_at": "2026-12-15T12:03:18+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Imane Khelif avant ses débuts pro : « Je me sens invincible, on ne peut pas me casser »",
-      "url": "https://boxemag.ouest-france.fr/boxe/imane-khelif-invincible-debuts-pro-elsa-hemat/",
-      "published_at": "2026-12-15T10:05:20+00:00"
     },
     {
       "publisher": "RMC Sport",
@@ -242,88 +266,10 @@
       "published_at": "2026-12-13T21:27:31+00:00"
     },
     {
-      "publisher": "FFBoxe",
-      "title": "Résultats des pros Français du week-end (12/12/2026)",
-      "url": "https://www.ffboxe.com/resultats-des-pros-francais-du-week-end-12-12-2026/",
-      "published_at": "2026-12-13T20:09:00+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "\"Ce qu'a fait le CIO n'est pas bien pour les droits de l'homme\": Imane Khelif fermement opposée aux tests de féminité aux Jeux olympiques",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/ce-qu-a-fait-le-cio-n-est-pas-bien-pour-les-droits-de-l-homme-imane-khelif-fermement-opposee-aux-tests-de-feminite-aux-jeux-olympiques_AV-202612130363.html",
       "published_at": "2026-12-13T17:11:22+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "\"Papa rentre à la maison\": Joshua demande pardon pour son absence à la naissance de sa fille (qu’il n’a toujours pas rencontrée)",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/papa-rentre-a-la-maison-joshua-demande-pardon-pour-son-absence-a-la-naissance-de-sa-fille-qu-il-n-a-toujours-pas-rencontree_AV-202612120289.html",
-      "published_at": "2026-12-12T16:13:27+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Josh Hokit fait une proposition folle après le choc Fury vs. Joshua",
-      "url": "https://lasueur.com/josh-hokit-fait-une-proposition-folle-apres-le-choc-fury-vs-joshua-12-12-2026",
-      "published_at": "2026-12-12T15:25:28+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Une légende de la boxe réagit au choc Joshua vs. Fury",
-      "url": "https://lasueur.com/une-legende-de-la-boxe-reagit-au-choc-joshua-vs-fury-12-12-2026",
-      "published_at": "2026-12-12T14:54:36+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Anthony Joshua connaît déjà son prochain challenger après sa victoire contre Tyson Fury",
-      "url": "https://lasueur.com/anthony-joshua-connait-deja-son-prochain-challenger-apres-sa-victoire-contre-tyson-fury-12-12-2026",
-      "published_at": "2026-12-12T13:00:00+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Tyson Fury réagit à sa défaite face à Anthony Joshua",
-      "url": "https://lasueur.com/tyson-fury-reagit-a-sa-defaite-face-a-anthony-joshua-12-12-2026",
-      "published_at": "2026-12-12T11:43:35+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Anthony Joshua rend hommage à Tyson Fury après sa défaite",
-      "url": "https://lasueur.com/anthony-joshua-rend-hommage-a-tyson-fury-apres-sa-defaite-12-12-2026",
-      "published_at": "2026-12-12T11:26:33+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Anthony Joshua prêt à raccrocher les gants ? Le champion répond",
-      "url": "https://lasueur.com/anthony-joshua-pret-a-raccrocher-les-gants-le-champion-repond-12-12-2026",
-      "published_at": "2026-12-12T11:05:53+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Francis Nganou réagit à la victoire d’Anthony Joshua sur Tyson Fury",
-      "url": "https://lasueur.com/francis-nganou-reagit-a-la-victoire-danthony-joshua-sur-tyson-fury-12-12-2026",
-      "published_at": "2026-12-12T10:37:46+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Jake Paul réagit au choc entre Anthony Joshua et Tyson Fury",
-      "url": "https://lasueur.com/jake-paul-reagit-au-choc-entre-anthony-joshua-et-tyson-fury-12-12-2026",
-      "published_at": "2026-12-12T10:20:05+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: \"Allez, battez-vous!\", quand même l'arbitre demande à Joshua et Fury de se réveiller",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-allez-battez-vous-quand-meme-l-arbitre-demande-a-joshua-et-fury-de-se-reveiller_AV-202612120161.html",
-      "published_at": "2026-12-12T09:10:30+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: Martin Bakole foudroie Deontay Wilder avec un KO impressionnant",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-martin-bakole-foudroie-deontay-wilder-avec-un-ko-impressionnant_AV-202612120127.html",
-      "published_at": "2026-12-12T07:40:09+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: Joshua remporte le \"combat de la décennie\" face à Fury dans un choc qui a déçu",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-tyson-fury-anthony-joshua-suivez-en-live-le-grand-combat-de-boxe-a-cardiff_LN-202612110664.html",
-      "published_at": "2026-12-12T03:05:36+00:00"
     }
   ],
   "unavailable_feeds": []
