@@ -2,6 +2,78 @@
   "instance": "featured",
   "items": [
     {
+      "publisher": "FFBoxe",
+      "title": "Dylan Paré-Lemonnier champion avec la manière",
+      "url": "https://www.ffboxe.com/dylan-pare-lemonnier-champion-avec-la-maniere/",
+      "published_at": "2026-12-20T16:19:03+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
+      "title": "Résultats des pros Français du week-end (19/12/2026)",
+      "url": "https://www.ffboxe.com/resultats-des-pros-francais-du-week-end-19-12-2026/",
+      "published_at": "2026-12-20T13:48:33+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Tony Yoka contre Jarrell Miller : Comment regarder le comnbat en direct à la TV ?",
+      "url": "https://boxemag.ouest-france.fr/boxe/tony-yoka-contre-jarrell-miller-comment-regarder-le-comnbat-en-direct-a-la-tv/",
+      "published_at": "2026-12-20T10:40:31+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Tony Yoka vs Jarrell Miller : à quelle heure les deux colosses entreront-ils sur le ring ?",
+      "url": "https://lasueur.com/tony-yoka-vs-jarrell-miller-a-quelle-heure-les-deux-colosses-entreront-ils-sur-le-ring-20-12-2026",
+      "published_at": "2026-12-20T10:00:00+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Résultats des combats Tony Yoka vs Jarrell Miller",
+      "url": "https://boxemag.ouest-france.fr/boxe/resultats-des-combats-tony-yoka-vs-jarrell-miller/",
+      "published_at": "2026-12-20T08:18:31+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Video: 24 Kg d’écart entre Tony Yoka et Jarrell Miller",
+      "url": "https://boxemag.ouest-france.fr/boxe/video-24-kg-decart-entre-tony-yoka-et-jarrell-miller/",
+      "published_at": "2026-12-20T08:08:57+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Résumé video du combat Devin Haney vs Liam Paro",
+      "url": "https://boxemag.ouest-france.fr/boxe/resume-video-du-combat-devin-haney-vs-liam-paro/",
+      "published_at": "2026-12-20T07:49:44+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "L’écart de poids hallucinant entre Tony Yoka et Jarrell Miller",
+      "url": "https://lasueur.com/ecart-poids-hallucinant-tony-yoka-jarrell-miller-20-12-2026",
+      "published_at": "2026-12-20T06:30:00+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Tony Yoka vs Jarrell Miller en direct : sur quelle chaîne TV et à quelle heure regarder le combat de boxe ce dimanche ?",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/tony-yoka-vs-jarrell-miller-en-direct-sur-quelle-chaine-tv-et-a-quelle-heure-regarder-le-combat-de-boxe-ce-dimanche_AN-202612200012.html",
+      "published_at": "2026-12-20T05:15:00+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Yoka vs Miller : comment suivre le combat de ce dimanche 20 décembre ?",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/yoka-vs-miller-comment-suivre-le-combat-de-ce-dimanche-20-decembre_AB-202612200017.html",
+      "published_at": "2026-12-20T04:05:00+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Jake Paul explique pourquoi il a choisi Cédric Doumbé pour son retour",
+      "url": "https://lasueur.com/jake-paul-explique-pourquoi-il-a-choisi-cedric-doumbe-pour-son-retour-20-12-2026",
+      "published_at": "2026-12-19T23:30:00+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Jake Paul réagit au pari fou de Floyd Mayweather",
+      "url": "https://lasueur.com/jake-paul-reagit-au-pari-fou-de-floyd-mayweather-19-12-2026",
+      "published_at": "2026-12-19T10:19:45+00:00"
+    },
+    {
       "publisher": "Boxemag",
       "title": "Résultats Cacace vs Ball : Anthony Cacace défend son titre WBA Super des super-plumes à Belfast",
       "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/resultats-cacace-ball-titre-wba-super-super-plumes-belfast/",
@@ -200,46 +272,16 @@
       "published_at": "2026-12-16T06:57:24+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Naoya Inoue va défier Bruce Carrington le 9 mars au Tokyo Dome",
-      "url": "https://boxemag.ouest-france.fr/boxe/naoya-inoue-bruce-carrington-9-mars-tokyo-dome/",
-      "published_at": "2026-12-16T06:44:02+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Résumé Vidéo du combat Imane Khelif vs Esla Hemat",
-      "url": "https://boxemag.ouest-france.fr/boxe/resume-video-du-combat-imane-khelif-vs-esla-hemat/",
-      "published_at": "2026-12-16T05:50:49+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "Boxe: l'Algérienne Imane Khelif, phénomène des JO 2024, s'impose avant la limite pour son premier combat professionnel",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-l-algerienne-imane-khelif-phenomene-des-jo-2024-s-impose-avant-la-limite-pour-son-premier-combat-professionnel_AN-202612150965.html",
       "published_at": "2026-12-15T23:22:55+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Imane Khelif bat Elsa Hemat par arrêt de l’arbitre au round 6",
-      "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/imane-khelif-bat-elsa-hemat-arret-arbitre-round-6-debuts-professionnels/",
-      "published_at": "2026-12-15T23:10:07+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "\"Un très faible QI\": la tension monte entre Jake Paul et Cédric Doumbè à une semaine de leur combat",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/un-tres-faible-qi-la-tension-monte-entre-jake-paul-et-cedric-doumbe-a-une-semaine-de-leur-combat_AN-202612150889.html",
       "published_at": "2026-12-15T21:00:36+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Lennox Lewis critiqué comme consultant Netflix lors de Fury-Joshua : « Début pénible »",
-      "url": "https://boxemag.ouest-france.fr/boxe/lennox-lewis-critique-consultant-netflix-fury-joshua/",
-      "published_at": "2026-12-15T17:26:06+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Michel Soro perd son titre IBO",
-      "url": "https://www.ffboxe.com/michel-soro-perd-son-titre-ibo/",
-      "published_at": "2026-12-15T15:26:43+00:00"
     },
     {
       "publisher": "La Sueur",
@@ -254,22 +296,10 @@
       "published_at": "2026-12-15T05:50:00+00:00"
     },
     {
-      "publisher": "FFBoxe",
-      "title": "Béchelgui Bahi nous a quittés",
-      "url": "https://www.ffboxe.com/bechelgui-bahi-nous-a-quittes/",
-      "published_at": "2026-12-14T11:27:21+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "Boxe: \"Le combat le plus important de ma carrière\", Tony Yoka affiche ses ambitions avant d’affronter l’Américain Jarrell Miller au Ghana",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-le-combat-le-plus-important-de-ma-carriere-tony-yoka-affiche-ses-ambitions-avant-d-affronter-l-americain-jarrell-miller-au-ghana_AV-202612130454.html",
       "published_at": "2026-12-13T21:27:31+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "\"Ce qu'a fait le CIO n'est pas bien pour les droits de l'homme\": Imane Khelif fermement opposée aux tests de féminité aux Jeux olympiques",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/ce-qu-a-fait-le-cio-n-est-pas-bien-pour-les-droits-de-l-homme-imane-khelif-fermement-opposee-aux-tests-de-feminite-aux-jeux-olympiques_AV-202612130363.html",
-      "published_at": "2026-12-13T17:11:22+00:00"
     }
   ],
   "unavailable_feeds": []
