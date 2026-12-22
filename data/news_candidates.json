@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "publisher": "FFBoxe",
+      "title": "En route vers Los Angeles 2028 : un tournoi interne pour sélectionner les Bleus aux Mondiaux 2027",
+      "url": "https://www.ffboxe.com/en-route-vers-los-angeles-2028-un-tournoi-interne-pour-selectionner-les-bleus-aux-mondiaux-2027/",
+      "published_at": "2026-12-22T15:41:53+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Boxe: un pet volontaire en plein combat, la technique provocatrice de l'adversaire du Français Christ Esabe",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-un-pet-volontaire-en-plein-combat-la-technique-provocatrice-de-l-adversaire-du-francais-christ-esabe_AV-202612220435.html",
+      "published_at": "2026-12-22T14:08:47+00:00"
+    },
+    {
       "publisher": "La Sueur",
       "title": "Jake Paul vs Cédric Doumbé : Booba choisit son camp et espère que « c’est pas truqué »",
       "url": "https://lasueur.com/jake-paul-vs-cedric-doumbe-booba-choisit-son-camp-et-espere-que-cest-pas-truque-22-12-2026",
@@ -289,12 +301,6 @@
       "published_at": "2026-12-18T22:52:47+00:00"
     },
     {
-      "publisher": "FFBoxe",
-      "title": "Dylan Paré-Lemonnier aura fort à faire",
-      "url": "https://www.ffboxe.com/dylan-pare-lemonnier-aura-fort-a-faire/",
-      "published_at": "2026-12-18T17:35:59+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "Tony Yoka vs Jarrell Miller : le Français face au numéro 1 mondial chez les poids lourds, en direct sur DAZN",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/tony-yoka-vs-jarrell-miller-le-francais-face-au-numero-1-mondial-chez-les-poids-lourds-en-direct-sur-dazn_AB-202612180415.html",
@@ -353,12 +359,6 @@
       "title": "Boxe: l'Algérienne Imane Khelif, phénomène des JO 2024, s'impose avant la limite pour son premier combat professionnel",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-l-algerienne-imane-khelif-phenomene-des-jo-2024-s-impose-avant-la-limite-pour-son-premier-combat-professionnel_AN-202612150965.html",
       "published_at": "2026-12-15T23:22:55+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "\"Un très faible QI\": la tension monte entre Jake Paul et Cédric Doumbè à une semaine de leur combat",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/un-tres-faible-qi-la-tension-monte-entre-jake-paul-et-cedric-doumbe-a-une-semaine-de-leur-combat_AN-202612150889.html",
-      "published_at": "2026-12-15T21:00:36+00:00"
     }
   ],
   "unavailable_feeds": []
