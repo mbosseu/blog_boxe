@@ -1,16 +1,28 @@
 {
   "items": [
     {
+      "publisher": "Boxemag",
+      "title": "Doumbé vs Jake Paul : Quel prix pour regarder le combat en direct sur DAZN ou Prime Video ?",
+      "url": "https://boxemag.ouest-france.fr/boxe/doumbe-jake-paul-prix-direct-dazn-prime-video/",
+      "published_at": "2026-12-22T17:53:23+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Jake Paul promet 1 000 dollars à son coach pour chaque coup de Cédric Doumbé : « Ça va être aussi facile »",
+      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-1000-dollars-coach-chaque-coup-cedric-doumbe-entrainement-public/",
+      "published_at": "2026-12-22T16:02:42+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Jake Paul répond au pari de Floyd Mayweather sur Cédric Doumbé : « Il ne sait clairement pas ce qu’il fait »",
+      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-repond-pari-floyd-mayweather-cedric-doumbe-face-2-face/",
+      "published_at": "2026-12-22T16:01:51+00:00"
+    },
+    {
       "publisher": "FFBoxe",
       "title": "En route vers Los Angeles 2028 : un tournoi interne pour sélectionner les Bleus aux Mondiaux 2027",
       "url": "https://www.ffboxe.com/en-route-vers-los-angeles-2028-un-tournoi-interne-pour-selectionner-les-bleus-aux-mondiaux-2027/",
       "published_at": "2026-12-22T15:41:53+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: un pet volontaire en plein combat, la technique provocatrice de l'adversaire du Français Christ Esabe",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-un-pet-volontaire-en-plein-combat-la-technique-provocatrice-de-l-adversaire-du-francais-christ-esabe_AV-202612220435.html",
-      "published_at": "2026-12-22T14:08:47+00:00"
     },
     {
       "publisher": "La Sueur",
@@ -325,18 +337,6 @@
       "published_at": "2026-12-17T18:40:20+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Cédric Doumbé avant Jake Paul : « Je n’ai jamais eu un combat facile comme celui-là, et de l’argent facile »",
-      "url": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-jake-paul-combat-facile-argent-facile/",
-      "published_at": "2026-12-17T07:00:50+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Bakary Samaké contre Ismael Flores en finalisation sur la carte Garcia-Lopez",
-      "url": "https://boxemag.ouest-france.fr/boxe/bakary-samake-contre-ismael-flores-en-finalisation-sur-la-carte-garcia-lopez/",
-      "published_at": "2026-12-17T06:50:04+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "\"Parodie grotesque\", \"démonstration sonore\"... La première victoire pro d'Imane Khelif suscite des réactions contrastées",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/parodie-grotesque-demonstration-sonore-la-premiere-victoire-pro-d-imane-khelif-suscite-des-reactions-contrastees_AV-202612160486.html",
@@ -349,16 +349,16 @@
       "published_at": "2026-12-16T13:30:49+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Deontay Wilder dément l’annonce de son dernier combat : « Le plus facile serait de prendre ma retraite, mais je ne veux pas l’accepter »",
-      "url": "https://boxemag.ouest-france.fr/boxe/deontay-wilder-dementi-dernier-combat-retraite/",
-      "published_at": "2026-12-16T10:40:09+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "Boxe: l'Algérienne Imane Khelif, phénomène des JO 2024, s'impose avant la limite pour son premier combat professionnel",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-l-algerienne-imane-khelif-phenomene-des-jo-2024-s-impose-avant-la-limite-pour-son-premier-combat-professionnel_AN-202612150965.html",
       "published_at": "2026-12-15T23:22:55+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "\"Un très faible QI\": la tension monte entre Jake Paul et Cédric Doumbè à une semaine de leur combat",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/un-tres-faible-qi-la-tension-monte-entre-jake-paul-et-cedric-doumbe-a-une-semaine-de-leur-combat_AN-202612150889.html",
+      "published_at": "2026-12-15T21:00:36+00:00"
     }
   ],
   "unavailable_feeds": []
