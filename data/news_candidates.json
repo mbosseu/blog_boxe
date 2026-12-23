@@ -2,6 +2,42 @@
   "items": [
     {
       "publisher": "Boxemag",
+      "title": "Résultats des combats Jake Paul vs Cédric Doumbé en direct",
+      "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/resultats-des-combats-jake-paul-vs-cedric-doumbe-en-direct/",
+      "published_at": "2026-12-23T17:26:20+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Un dernier face-off chaotique: Jake Paul et Cédric Doumbè en viennent aux mains avant leur combat tant attendu",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/un-dernier-face-off-chaotique-jake-paul-et-cedric-doumbe-en-viennent-aux-mains-avant-leur-combat-tant-attendu_AV-202612230502.html",
+      "published_at": "2026-12-23T16:25:59+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Jake Paul bouscule Cedric Doumbe lors de la pesée ; Doumbe fonce sur lui",
+      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-bouscule-cedric-doumbe-lors-de-la-pesee-doumbe-fonce-sur-lui/",
+      "published_at": "2026-12-23T16:24:58+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "\"Nique-lui sa mère\": Cédric Doumbè finit par condamner les propos de Redouane Bougheraba avant son combat contre Jake Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/nique-lui-sa-mere-cedric-doumbe-finit-par-condamner-les-propos-de-redouane-bougheraba-avant-son-combat-contre-jake-paul_AV-202612230438.html",
+      "published_at": "2026-12-23T14:38:21+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "\"J'en peux plus de cette merde\", le gros craquage de Jake Paul après avoir validé sa pesée pour son combat contre Cédric Doumbè",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/j-en-peux-plus-de-cette-merde-le-gros-craquage-de-jake-paul-apres-avoir-valide-sa-pesee-pour-son-combat-contre-cedric-doumbe_AV-202612230380.html",
+      "published_at": "2026-12-23T12:30:15+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "\"Mon sport favori, c'était la bouffe\": le poids, l'autre combat de Cédric Doumbè avant son choc contre Jake Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/mon-sport-favori-c-etait-la-bouffe-le-poids-l-autre-combat-de-cedric-doumbe-avant-son-choc-contre-jake-paul_AN-202612230377.html",
+      "published_at": "2026-12-23T12:26:38+00:00"
+    },
+    {
+      "publisher": "Boxemag",
       "title": "Chris Eubank Jr vs Kell Brook : le combat est officiel pour le 6 mars 2027 à Manchester",
       "url": "https://boxemag.ouest-france.fr/boxe/chris-eubank-jr-vs-kell-brook-officiel-6-mars-2027-manchester/",
       "published_at": "2026-12-23T07:53:30+00:00"
@@ -307,18 +343,6 @@
       "published_at": "2026-12-19T07:07:54+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Miller vs Yoka : quelle heure, quelle chaîne pour regarder le combat en direct ?",
-      "url": "https://boxemag.ouest-france.fr/boxe/miller-yoka-quelle-heure-quelle-chaine-regarder-combat-direct-dazn/",
-      "published_at": "2026-12-19T06:51:47+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Vidéo: Double altercation entre Jarrell Miller et Tony Yoka lors de la dernière conférence de presse avant leur combat",
-      "url": "https://boxemag.ouest-france.fr/boxe/video-double-altercation-entre-jarrell-miller-et-tony-yoka-lors-de-la-derniere-conference-de-presse-avant-leur-combat/",
-      "published_at": "2026-12-19T05:54:19+00:00"
-    },
-    {
       "publisher": "FFBoxe",
       "title": "Abderrahmane Cherragi battu en Italie",
       "url": "https://www.ffboxe.com/abderrahmane-cherragi-battu-en-italie/",
@@ -335,12 +359,6 @@
       "title": "Tony Yoka vs Jarrell Miller : le Français face au numéro 1 mondial chez les poids lourds, en direct sur DAZN",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/tony-yoka-vs-jarrell-miller-le-francais-face-au-numero-1-mondial-chez-les-poids-lourds-en-direct-sur-dazn_AB-202612180415.html",
       "published_at": "2026-12-18T11:13:17+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: mort d’Anaclet Wamba, le corps de l’ancien champion du monde retrouvé sur un chemin à Saint-Brieuc",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-mort-d-anaclet-wamba-le-corps-de-l-ancien-champion-du-monde-retrouve-sur-un-chemin-a-saint-brieuc_AN-202612171077.html",
-      "published_at": "2026-12-17T23:19:53+00:00"
     }
   ],
   "unavailable_feeds": []
