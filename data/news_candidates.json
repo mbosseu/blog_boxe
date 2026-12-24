@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "publisher": "RMC Sport",
+      "title": "DIRECT. Doumbè-Paul: suivez en direct le combat de boxe du réveillon de Noël",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_LN-202612240205.html",
+      "published_at": "2026-12-24T17:23:59+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Boxe: discussion avec Anthony Joshua, visio avec Mike Tyson... comment Cédric Doumbè a passé les dernières heures avant son combat contre Jake Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-discussion-avec-anthony-joshua-visio-avec-mike-tyson-comment-cedric-doumbe-a-passe-les-dernieres-heures-avant-son-combat-contre-jake-paul_AV-202612240420.html",
+      "published_at": "2026-12-24T16:14:14+00:00"
+    },
+    {
       "publisher": "Boxemag",
       "title": "Doumbé vs Jake Paul: à quelle heure, sur quelle chaîne et à quel prix regarder le combat?",
       "url": "https://boxemag.ouest-france.fr/boxe/doumbe-vs-jake-paul-a-quelle-heure-sur-quelle-chaine-et-a-quel-prix-regarder-le-combat/",
@@ -23,12 +35,6 @@
       "title": "Jake Paul conteste la balance après avoir dépassé la limite de poids pour son combat avec Cedric Doumbe",
       "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-conteste-la-balance-apres-avoir-depasse-la-limite-de-poids-pour-son-combat-avec-cedric-doumbe/",
       "published_at": "2026-12-24T10:06:53+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "DIRECT. Doumbè-Paul: suivez en direct le combat de boxe du réveillon de Noël",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_LN-202612240205.html",
-      "published_at": "2026-12-24T09:42:43+00:00"
     },
     {
       "publisher": "Boxemag",
@@ -353,12 +359,6 @@
       "title": "Boxe: terrible désillusion pour Tony Yoka, mis KO par Jarrell Miller au Ghana",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-live-le-combat-entre-tony-yoka-et-jarrell-miller-au-ghana_LN-202612200296.html",
       "published_at": "2026-12-20T22:49:19+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Dylan Paré-Lemonnier champion avec la manière",
-      "url": "https://www.ffboxe.com/dylan-pare-lemonnier-champion-avec-la-maniere/",
-      "published_at": "2026-12-20T16:19:03+00:00"
     }
   ],
   "unavailable_feeds": []
