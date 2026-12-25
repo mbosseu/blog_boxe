@@ -1,16 +1,172 @@
 {
   "items": [
     {
+      "publisher": "La Sueur",
+      "title": "Jake Paul hospitalisé après sa défaite, ses proches donnent les dernières nouvelles",
+      "url": "https://lasueur.com/jake-paul-hospitalise-apres-sa-defaite-ses-proches-donnent-les-dernieres-nouvelles-25-12-2026",
+      "published_at": "2026-12-25T10:29:00+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Jake Paul change de photo de profil après sa défaite contre Cédric Doumbé",
+      "url": "https://lasueur.com/jake-paul-change-de-photo-de-profil-apres-sa-defaite-contre-cedric-doumbe-25-12-2026",
+      "published_at": "2026-12-25T10:12:48+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Baki réagit à la masterclass de Cédric Doumbé contre Jake Paul",
+      "url": "https://lasueur.com/baki-reagit-a-la-masterclass-de-cedric-doumbe-contre-jake-paul-25-12-2026",
+      "published_at": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Floyd Mayweather touche le jackpot grâce à Cédric Doumbé",
+      "url": "https://lasueur.com/floyd-mayweather-touche-le-jackpot-grace-a-cedric-doumbe-25-12-2026",
+      "published_at": "2026-12-25T09:52:05+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "« Je n’ai pas été surpris par le résultat » : Nakisa Bidarian, le patron de MVP, réagit au KO de Jake Paul contre Cédric Doumbé",
+      "url": "https://boxemag.ouest-france.fr/boxe/je-nai-pas-ete-surpris-par-le-resultat-nakisa-bidarian-le-patron-de-mvp-reagit-au-ko-de-jake-paul-contre-cedric-doumbe/",
+      "published_at": "2026-12-25T08:54:30+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Cédric Doumbé attend que Jake Paul tienne parole et prenne sa retraite après son KO",
+      "url": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-attend-que-jake-paul-tienne-parole-et-prenne-sa-retraite-apres-son-ko/",
+      "published_at": "2026-12-25T08:50:47+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "“J’ai gagné, non ?” : Jake Paul plaisante depuis l’hôpital après son KO contre Cédric Doumbé",
+      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-plaisante-depuis-lhopital-apres-son-ko-contre-cedric-doumbe/",
+      "published_at": "2026-12-25T08:48:47+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "VIDEO. L’entrée culte de Cédric Doumbé  avant son combat contre Jake Paul",
+      "url": "https://boxemag.ouest-france.fr/boxe/video-lentree-culte-de-cedric-doumbe-avant-son-combat-contre-jake-paul/",
+      "published_at": "2026-12-25T08:33:58+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Cédric Doumbé révèle qu’il s’était bien blessé avant son combat contre Jake Paul",
+      "url": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-revele-quil-setait-bien-blesse-avant-son-combat-contre-jake-paul/",
+      "published_at": "2026-12-25T08:08:31+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Cedric Doumbé réagit à son KO sur Jake Paul en conférence de presse d’apres combat",
+      "url": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-reagit-a-son-ko-sur-jake-paul-en-conference-de-presse-dapres-combat/",
+      "published_at": "2026-12-25T07:47:19+00:00"
+    },
+    {
       "publisher": "RMC Sport",
-      "title": "DIRECT. Doumbè-Paul: suivez en direct le combat de boxe du réveillon de Noël",
+      "title": "\"J'ai gagné, n'est-ce pas?\": la réaction pleine d'autodérision de Jake Paul sur un lit d'hôpital après sa défaite contre Cédric Doumbè",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/j-ai-gagne-n-est-ce-pas-la-reaction-pleine-d-autoderision-de-jake-paul-sur-un-lit-d-hopital-apres-sa-defaite-contre-cedric-doumbe_AV-202612250085.html",
+      "published_at": "2026-12-25T07:06:21+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "\"Une seule main me suffit pour Jake\", Doumbè confirme qu'il s'était blessé à l'épaule avant de combattre Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/une-seule-main-me-suffit-pour-jake-doumbe-confirme-qu-il-s-etait-blesse-a-l-epaule-avant-de-combattre-paul_AN-202612250076.html",
+      "published_at": "2026-12-25T06:37:29+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "\"Désolé papa\", Jake Paul a tenu son pari après sa défaite contre Cédric Doumbè",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/desole-papa-jake-paul-a-tenu-son-pari-apres-sa-defaite-contre-cedric-doumbe_AN-202612250062.html",
+      "published_at": "2026-12-25T06:15:38+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "\"Il a besoin de passer un scanner\", Doumbè critique le face-à-face \"très bizarre\" entre Jake Paul et KSI",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/il-a-besoin-de-passer-un-scanner-doumbe-critique-le-face-a-face-tres-bizarre-entre-jake-paul-et-ksi_AN-202612250050.html",
+      "published_at": "2026-12-25T05:57:28+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Boxe: la vidéo de l'incroyable KO infligé par Cédric Doumbè à Jake Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-la-video-de-l-incroyable-ko-inflige-par-cedric-doumbe-a-jake-paul_AN-202612250033.html",
+      "published_at": "2026-12-25T05:23:19+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Résumé Video du combat Jake Paul vs Cedric Doumbé",
+      "url": "https://boxemag.ouest-france.fr/boxe/resume-video-du-combat-jake-paul-vs-cedric-doumbe/",
+      "published_at": "2026-12-25T01:37:00+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "De la poussette pour bébé au crochet dévastateur: récit de la magistrale victoire par KO de Cédric Doumbè face à Jake Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/de-la-poussette-pour-bebe-au-crochet-devastateur-recit-de-la-magistrale-victoire-par-ko-de-doumbe-face-a-jake-paul_AN-202612240563.html",
+      "published_at": "2026-12-24T23:45:47+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Boxe: énorme Cédric Doumbè! Le Français met KO Jake Paul sur un terrible crochet du gauche au 6e round",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_LN-202612240205.html",
-      "published_at": "2026-12-24T17:23:59+00:00"
+      "published_at": "2026-12-24T23:37:55+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "\"Hey, je vous avais dit quoi?\" Le show de Cédric Doumbè au micro après sa sublime victoire par KO face à Jake Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/hey-je-vous-avais-dit-quoi-le-show-de-cedric-doumbe-au-micro-apres-sa-sublime-victoire-par-ko-face-a-jake-paul_AN-202612240562.html",
+      "published_at": "2026-12-24T23:32:44+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "VIDEO. Cédric Doumbé met KO Jake Paul au round 6",
+      "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/video-cedric-doumbe-met-ko-jake-paul-au-round-6/",
+      "published_at": "2026-12-24T23:16:38+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Cédric Doumbé éteint Jake Paul au sixième round",
+      "url": "https://lasueur.com/cedric-doumbe-eteint-jake-paul-sixieme-round-24-12-2026",
+      "published_at": "2026-12-24T22:55:00+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "\"Jake c’est l’heure de dormir\": la folle entrée sur le ring de Cédric Doumbè avec une poupée et une poussette",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-c-est-l-heure-de-dormir-l-entree-folle-sur-le-ring-de-cedric-doumbe-une-poupee-et-avec-une-poussette_AN-202612240547.html",
+      "published_at": "2026-12-24T22:23:55+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Yamal, Joshua, Usyk, Hakimi… Pluie de stars pour le combat entre Cédric Doumbè et Jake Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/yamal-joshua-usyk-hakimi-pluie-de-stars-pour-le-combat-entre-cedric-doumbe-et-jake-paul_AN-202612240544.html",
+      "published_at": "2026-12-24T21:57:32+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Une arrivée très remarquée: Jake Paul débarque en Batmobile avant son combat contre Cédric Doumbè",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/une-arrivee-tres-remarquee-jake-paul-debarque-en-batmobile-avant-son-combat-contre-cedri-doumbe_AV-202612240508.html",
+      "published_at": "2026-12-24T19:46:36+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
+      "title": "Narymane Benloucif Berche s'incline aux points",
+      "url": "https://www.ffboxe.com/narymane-benloucif-berche-sincline-aux-points/",
+      "published_at": "2026-12-24T18:52:58+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Cédric Doumbé révèle une blessure problématique avant Jake Paul",
+      "url": "https://lasueur.com/cedric-doumbe-revele-une-blessure-problematique-avant-jake-paul-24-12-2026",
+      "published_at": "2026-12-24T17:45:00+00:00"
     },
     {
       "publisher": "RMC Sport",
       "title": "Boxe: discussion avec Anthony Joshua, visio avec Mike Tyson... comment Cédric Doumbè a passé les dernières heures avant son combat contre Jake Paul",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-discussion-avec-anthony-joshua-visio-avec-mike-tyson-comment-cedric-doumbe-a-passe-les-dernieres-heures-avant-son-combat-contre-jake-paul_AV-202612240420.html",
       "published_at": "2026-12-24T16:14:14+00:00"
+    },
+    {
+      "publisher": "La Sueur",
+      "title": "Sean Strickland a déjà un deal avec Jake Paul !",
+      "url": "https://lasueur.com/sean-strickland-a-deja-un-deal-avec-jake-paul-24-12-2026",
+      "published_at": "2026-12-24T12:25:00+00:00"
     },
     {
       "publisher": "Boxemag",
@@ -175,22 +331,10 @@
       "published_at": "2026-12-22T16:02:42+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Jake Paul répond au pari de Floyd Mayweather sur Cédric Doumbé : « Il ne sait clairement pas ce qu’il fait »",
-      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-repond-pari-floyd-mayweather-cedric-doumbe-face-2-face/",
-      "published_at": "2026-12-22T16:01:51+00:00"
-    },
-    {
       "publisher": "FFBoxe",
       "title": "En route vers Los Angeles 2028 : un tournoi interne pour sélectionner les Bleus aux Mondiaux 2027",
       "url": "https://www.ffboxe.com/en-route-vers-los-angeles-2028-un-tournoi-interne-pour-selectionner-les-bleus-aux-mondiaux-2027/",
       "published_at": "2026-12-22T15:41:53+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Cédric Doumbé vs Jake Paul : les dernières cotes montrent un large favori",
-      "url": "https://lasueur.com/cedric-doumbe-jake-paul-dernieres-cotes-large-favori-22-12-2026",
-      "published_at": "2026-12-22T14:45:00+00:00"
     },
     {
       "publisher": "RMC Sport",
@@ -199,28 +343,10 @@
       "published_at": "2026-12-22T14:08:47+00:00"
     },
     {
-      "publisher": "La Sueur",
-      "title": "Jake Paul vs Cédric Doumbé : Booba choisit son camp et espère que « c’est pas truqué »",
-      "url": "https://lasueur.com/jake-paul-vs-cedric-doumbe-booba-choisit-son-camp-et-espere-que-cest-pas-truque-22-12-2026",
-      "published_at": "2026-12-22T11:20:00+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Cédric Doumbé annonce la couleur avant d’affronter Jake Paul",
-      "url": "https://lasueur.com/cedric-doumbe-annonce-la-couleur-avant-daffronter-jake-paul-22-12-2026",
-      "published_at": "2026-12-22T10:56:14+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "Boxe: \"Je suis content de ma prestation\", Tony Yoka ambitieux pour sa carrière malgré son KO face à Miller",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-je-suis-content-de-ma-prestation-tony-yoka-ambitieux-pour-sa-carriere-malgre-son-ko-face-a-miller_AV-202612220267.html",
       "published_at": "2026-12-22T09:42:14+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Jake Paul contre Cédric Doumbé : Comment regarder en Direct, date, entrée sur le ring et programme",
-      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-contre-cedric-doumbe-comment-regarder-en-direct-date-entree-sur-le-ring-et-programme/",
-      "published_at": "2026-12-22T08:34:47+00:00"
     },
     {
       "publisher": "RMC Sport",
@@ -233,132 +359,6 @@
       "title": "Jake Paul vs Cédric Doumbé : le choc de Noël à Dubaï, à regarder en direct sur DAZN",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-paul-vs-cedric-doumbe-le-choc-de-noel-a-dubai-a-regarder-en-direct-sur-dazn_AB-202612220009.html",
       "published_at": "2026-12-22T05:20:00+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Cédric Doumbé vs Jake Paul : quelle heure, quelle chaîne ?",
-      "url": "https://lasueur.com/cedric-doumbe-vs-jake-paul-quelle-heure-quelle-chaine-21-12-2026",
-      "published_at": "2026-12-21T20:59:00+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "\"Je ne m’appelle pas Irma\": quel avenir pour Tony Yoka après sa défaite sur un KO terrible en demi-finale mondiale?",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/je-ne-m-appelle-pas-irma-quel-avenir-pour-tony-yoka-apres-sa-defaite-sur-un-ko-terrible-en-demi-finale-mondiale_AV-202612210646.html",
-      "published_at": "2026-12-21T19:36:24+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Jake Paul attaque : « Cédric Doumbé a un QI très faible »",
-      "url": "https://lasueur.com/jake-paul-attaque-cedric-doumbe-a-un-qi-tres-faible-21-12-2026",
-      "published_at": "2026-12-21T18:20:00+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "\"C’est fini\"... Quelle suite pour Yoka, battu par Miller ?",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/video-c-est-fini-quelle-suite-pour-yoka-battu-par-miller_VN-202612210564.html",
-      "published_at": "2026-12-21T17:21:23+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Edgar Berlanga affrontera l’invaincu Connor Coyle le 29 janvier à Las Vegas pour lancer l’année de Zuffa Boxing",
-      "url": "https://boxemag.ouest-france.fr/boxe/edgar-berlanga-connor-coyle-29-janvier-las-vegas-zuffa-boxing-15/",
-      "published_at": "2026-12-21T17:21:00+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Jake Paul révèle son addiction aux antidouleurs après sa mâchoire cassée contre Anthony Joshua",
-      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-addiction-antidouleurs-machoire-cassee-anthony-joshua/",
-      "published_at": "2026-12-21T17:18:52+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "\"Tout n'est pas à jeter\": Yoka y croit encore malgré le KO monstrueux subi face à Miller",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/tout-n-est-pas-a-jeter-yoka-y-croit-encore-malgre-le-ko-monstrueux-subi-face-a-miller_AV-202612210546.html",
-      "published_at": "2026-12-21T17:09:10+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "“Tout n’est pas à jeter”: Tony Yoka réagit à sa défaite par KO contre Jarrel Miller lors du combat à Accra au Ghana",
-      "url": "https://boxemag.ouest-france.fr/boxe/tout-nest-pas-a-jeter-tony-yoka-reagit-a-sa-defaite-par-ko-contre-jarrel-miller-lors-du-combat-a-accra-au-ghana/",
-      "published_at": "2026-12-21T16:06:17+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Les tableaux des CFA sont en ligne",
-      "url": "https://www.ffboxe.com/les-tableaux-des-cfa-sont-en-ligne/",
-      "published_at": "2026-12-21T16:05:08+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Non à la fin du pass'sport !",
-      "url": "https://www.ffboxe.com/non-a-la-fin-du-passsport/",
-      "published_at": "2026-12-21T15:34:09+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Championnats de la Caraïbe 2026 : cinq médailles pour la Guadeloupe !",
-      "url": "https://www.ffboxe.com/championnats-de-la-caraibe-2026-cinq-medailles-pour-la-guadeloupe/",
-      "published_at": "2026-12-21T14:42:36+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: la somme folle misée par Floyd Mayweather sur une victoire de Cédric Doumbè contre Jake Paul",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-la-somme-folle-misee-par-floyd-mayweather-sur-une-victoire-de-cedric-doumbe-contre-jake-paul_AV-202612210386.html",
-      "published_at": "2026-12-21T12:23:44+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Avant Cédric Doumbé, Jake Paul révèle le poids lourd qui l’a plus détruit qu’Anthony Joshua",
-      "url": "https://lasueur.com/avant-cedric-doumbe-jake-paul-revele-le-poids-lourd-qui-la-plus-detruit-quanthony-joshua-21-12-2026",
-      "published_at": "2026-12-21T10:43:00+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: les images de respect entre Miller et Yoka après le KO subi par le Français",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-les-images-de-respect-entre-miller-et-yoka-apres-le-ko-subi-par-le-francais_AV-202612210306.html",
-      "published_at": "2026-12-21T10:31:25+00:00"
-    },
-    {
-      "publisher": "La Sueur",
-      "title": "Jarrell Miller se livre après sa victoire sur Tony Yoka",
-      "url": "https://lasueur.com/jarrell-miller-se-livre-apres-sa-victoire-sur-tony-yoka-21-12-2026",
-      "published_at": "2026-12-21T06:48:35+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Résumé Vidéo: Tony Yoka vs Jarrell Miller",
-      "url": "https://boxemag.ouest-france.fr/boxe/resume-video-tony-yoka-vs-jarrell-miller/",
-      "published_at": "2026-12-21T06:35:30+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Jarrell Miller met KO Tony Yoka au round 4 à Accra",
-      "url": "https://boxemag.ouest-france.fr/boxe/jarrell-miller-met-ko-tony-yoka-au-round-4-a-accra/",
-      "published_at": "2026-12-21T06:23:07+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Cruelle désillusion pour Tony Yoka",
-      "url": "https://www.ffboxe.com/cruelle-desillusion-pour-tony-yoka/",
-      "published_at": "2026-12-21T00:29:33+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Jordy Weiss se relance avec une ceinture IBO",
-      "url": "https://www.ffboxe.com/jordy-weiss-se-relance-avec-une-ceinture-ibo/",
-      "published_at": "2026-12-21T00:01:11+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: l'uppercut dévastateur de Miller qui a mis KO Yoka en vidéo",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-l-uppercut-devastateur-de-miller-qui-a-mis-ko-yoka-en-video_AV-202612200391.html",
-      "published_at": "2026-12-20T23:01:30+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: terrible désillusion pour Tony Yoka, mis KO par Jarrell Miller au Ghana",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-live-le-combat-entre-tony-yoka-et-jarrell-miller-au-ghana_LN-202612200296.html",
-      "published_at": "2026-12-20T22:49:19+00:00"
     }
   ],
   "unavailable_feeds": []
