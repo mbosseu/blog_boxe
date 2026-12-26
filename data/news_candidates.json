@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "publisher": "RMC Sport",
+      "title": "\"C'était la fenêtre de tir parfaite\": pourquoi Cédric Doumbè se retrouve dans une position parfaite après sa victoire contre Jake Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/c-etait-la-fenetre-de-tir-parfaite-pourquoi-cedric-doumbe-se-retrouve-dans-une-position-parfaite-apres-sa-victoire-contre-jake-paul_AV-202612260150.html",
+      "published_at": "2026-12-26T13:38:06+00:00"
+    },
+    {
       "publisher": "Boxemag",
       "title": "Cédric Doumbé entre dans le top 80 mondial du classement des lourds-légers sur BoxRec après son KO contre Jake Paul",
       "url": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-entre-dans-le-top-80-mondial-du-classement-des-lourds-legers-sur-boxrec-apres-son-ko-contre-jake-paul/",
@@ -211,6 +217,12 @@
       "published_at": "2026-12-24T19:46:36+00:00"
     },
     {
+      "publisher": "FFBoxe",
+      "title": "Narymane Benloucif Berche s'incline aux points",
+      "url": "https://www.ffboxe.com/narymane-benloucif-berche-sincline-aux-points/",
+      "published_at": "2026-12-24T18:52:58+00:00"
+    },
+    {
       "publisher": "La Sueur",
       "title": "Cédric Doumbé révèle une blessure problématique avant Jake Paul",
       "url": "https://lasueur.com/cedric-doumbe-revele-une-blessure-problematique-avant-jake-paul-24-12-2026",
@@ -245,6 +257,12 @@
       "title": "Combien va toucher Cédric Doumbé pour le combat contre jake Paul ?",
       "url": "https://boxemag.ouest-france.fr/boxe/combien-va-toucher-cedric-doumbe-pour-le-combat-contre-jake-paul/",
       "published_at": "2026-12-24T09:19:38+00:00"
+    },
+    {
+      "publisher": "FFBoxe",
+      "title": "Narymane Benloucif Berche veut créer la surprise",
+      "url": "https://www.ffboxe.com/narymane-benloucif-berche-veut-creer-la-surprise/",
+      "published_at": "2026-12-24T09:04:23+00:00"
     },
     {
       "publisher": "Boxemag",
@@ -341,24 +359,7 @@
       "title": "Chris Eubank Jr vs Kell Brook : le combat est officiel pour le 6 mars 2027 à Manchester",
       "url": "https://boxemag.ouest-france.fr/boxe/chris-eubank-jr-vs-kell-brook-officiel-6-mars-2027-manchester/",
       "published_at": "2026-12-23T07:53:30+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Jake Paul-Cédric Doumbè: et si c'était la dernière fois que l'on voyait \"The Best\" sur un ring?",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/cedric-doumbe-peut-il-raccrocher-les-gants-apres-son-combat-contre-jake-paul_AN-202612230011.html",
-      "published_at": "2026-12-23T07:04:00+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Jake Paul est prêt à tester sa nouvelle mâchoire en “titane” face à Cedric Doumbé",
-      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-est-pret-a-tester-sa-nouvelle-machoire-en-titane-face-a-cedric-doumbe/",
-      "published_at": "2026-12-22T19:11:14+00:00"
     }
   ],
-  "unavailable_feeds": [
-    {
-      "publisher": "FFBoxe",
-      "error": "HTTPError"
-    }
-  ]
+  "unavailable_feeds": []
 }
