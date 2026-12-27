@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "publisher": "Boxemag",
+      "title": "Demetrious Johnson dézingue le face à face entre Jake Paul et KSI après le KO de Cédric Doumbé",
+      "url": "https://boxemag.ouest-france.fr/boxe/demetrious-johnson-dezingue-le-face-a-face-entre-jake-paul-et-ksi-apres-le-ko-de-cedric-doumbe/",
+      "published_at": "2026-12-27T17:38:51+00:00"
+    },
+    {
       "publisher": "RMC Sport",
       "title": "\"J’étais vraiment énervé\": la mésaventure de Cédric Doumbè lors de son entrée face à Jake Paul",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/j-etais-vraiment-enerve-la-mesaventure-de-cedric-doumbe-lors-de-son-entree-face-a-jake-paul_AV-202612270092.html",
@@ -353,12 +359,6 @@
       "title": "Jake Paul bouscule Cedric Doumbe lors de la pesée ; Doumbe fonce sur lui",
       "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-bouscule-cedric-doumbe-lors-de-la-pesee-doumbe-fonce-sur-lui/",
       "published_at": "2026-12-23T16:24:58+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Chris Eubank Jr vs Kell Brook : le combat est officiel pour le 6 mars 2027 à Manchester",
-      "url": "https://boxemag.ouest-france.fr/boxe/chris-eubank-jr-vs-kell-brook-officiel-6-mars-2027-manchester/",
-      "published_at": "2026-12-23T07:53:30+00:00"
     }
   ],
   "unavailable_feeds": []
