@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "publisher": "FFBoxe",
+      "title": "CQP Animateur professionnel",
+      "url": "https://www.ffboxe.com/cqp-animateur-professionnel/",
+      "published_at": "2026-12-29T09:56:51+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Mayweather vs Matty Floyd : la carte complète de la soirée « Can’t Stop This! The GOAT in BKK » à Bangkok le 2 janvier",
+      "url": "https://boxemag.ouest-france.fr/boxe/mayweather-matty-floyd-carte-complete-soiree-bangkok-2-janvier/",
+      "published_at": "2026-12-29T08:52:14+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Boxe: \"Prendre le temps de réfléchir sérieusement\", Jake Paul n'écarte pas la retraite après sa défaite contre Doumbè",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-prendre-le-temps-de-reflechir-serieusement-jake-paul-n-ecarte-pas-la-retraite-apres-sa-defaite-contre-doumbe_AV-202612290150.html",
+      "published_at": "2026-12-29T07:52:51+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "« Signe ce contrat » : George Kambosos Jr presse Gervonta Davis pour son retour",
+      "url": "https://boxemag.ouest-france.fr/boxe/george-kambosos-jr-gervonta-davis-signe-ce-contrat/",
+      "published_at": "2026-12-28T20:16:05+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Alistair Overeem accuse Rico Verhoeven de l’esquiver : « Rico joue à l’esquive »",
+      "url": "https://boxemag.ouest-france.fr/boxe/alistair-overeem-rico-verhoeven-esquive-boxe/",
+      "published_at": "2026-12-28T19:09:24+00:00"
+    },
+    {
       "publisher": "Boxemag",
       "title": "Jake Paul envisage de prendre sa retraite après son KO contre Cédric Doumbé",
       "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-envisage-retraite-ko-cedric-doumbe/",
@@ -301,22 +331,10 @@
       "published_at": "2026-12-24T09:04:23+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Doumbé vs Jake Paul : les combats préliminaires diffusés gratuitement sur YouTube",
-      "url": "https://boxemag.ouest-france.fr/boxe/doumbe-jake-paul-combats-preliminaires-gratuits-youtube/",
-      "published_at": "2026-12-24T08:59:52+00:00"
-    },
-    {
       "publisher": "RMC Sport",
       "title": "Jake Paul vs Cédric Doumbè: à quelle heure devrait commencer le combat de boxe de ce 24 décembre?",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-paul-vs-cedric-doumbe-a-quelle-heure-devrait-commencer-le-combat-de-boxe-de-ce-24-decembre_AV-202612240218.html",
       "published_at": "2026-12-24T08:58:35+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Doumbé vs Jake Paul : DAZN casse le prix de son abonnement avec une offre spéciale pour le combat",
-      "url": "https://boxemag.ouest-france.fr/boxe/doumbe-vs-jake-paul-dazn-casse-le-prix-de-son-abonnement-avec-une-offre-speciale-pour-le-combat/",
-      "published_at": "2026-12-24T07:54:52+00:00"
     },
     {
       "publisher": "RMC Sport",
@@ -341,24 +359,6 @@
       "title": "Jake Paul - Cédric Doumbé : à quelle heure et sur quelle chaîne TV regarder le combat de boxe en direct ?",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-paul-cedric-doumbe-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-le-combat-de-boxe-en-direct_AN-202612240011.html",
       "published_at": "2026-12-24T05:10:00+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Jake Paul vs. Cédric Doumbé : comment et à quelle heure regarder le combat de ce 24 décembre 2026 ?",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-paul-vs-cedric-doumbe-comment-et-a-quelle-heure-regarder-le-combat-de-ce-24-decembre-2026_AB-202612240008.html",
-      "published_at": "2026-12-24T04:20:00+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Streaming Jake Paul vs Cédric Doumbé : comment regarder le combat de boxe en direct ce jeudi ?",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/streaming-jake-paul-vs-cedric-doumbe-comment-regarder-le-combat-de-boxe-en-direct-ce-jeudi_AN-202612230020.html",
-      "published_at": "2026-12-23T19:30:00+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Résultats des combats Jake Paul vs Cédric Doumbé en direct",
-      "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/resultats-des-combats-jake-paul-vs-cedric-doumbe-en-direct/",
-      "published_at": "2026-12-23T17:26:20+00:00"
     }
   ],
   "unavailable_feeds": []
