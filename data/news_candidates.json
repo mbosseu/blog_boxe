@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "publisher": "Boxemag",
+      "title": "Terence Crawford cite les quatre seuls boxeurs comparables à Floyd Mayweather",
+      "url": "https://boxemag.ouest-france.fr/boxe/terence-crawford-quatre-boxeurs-comparables-floyd-mayweather/",
+      "published_at": "2026-12-30T13:42:50+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Canelo Alvarez : Erislandy Lara réclame la revanche « que les fans attendent »",
+      "url": "https://boxemag.ouest-france.fr/boxe/canelo-alvarez-erislandy-lara-revanche/",
+      "published_at": "2026-12-30T13:42:22+00:00"
+    },
+    {
+      "publisher": "Boxemag",
+      "title": "Filip Hrgovic propose une unification à Anthony Joshua : « Je vais le mettre KO »",
+      "url": "https://boxemag.ouest-france.fr/boxe/filip-hrgovic-anthony-joshua-unification-ko/",
+      "published_at": "2026-12-30T13:41:27+00:00"
+    },
+    {
       "publisher": "FFBoxe",
       "title": "CQP Animateur professionnel",
       "url": "https://www.ffboxe.com/cqp-animateur-professionnel/",
@@ -11,6 +29,12 @@
       "title": "Mayweather vs Matty Floyd : la carte complète de la soirée « Can’t Stop This! The GOAT in BKK » à Bangkok le 2 janvier",
       "url": "https://boxemag.ouest-france.fr/boxe/mayweather-matty-floyd-carte-complete-soiree-bangkok-2-janvier/",
       "published_at": "2026-12-29T08:52:14+00:00"
+    },
+    {
+      "publisher": "RMC Sport",
+      "title": "Boxe: \"Prendre le temps de réfléchir sérieusement\", Jake Paul n'écarte pas la retraite après sa défaite contre Doumbè",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-prendre-le-temps-de-reflechir-serieusement-jake-paul-n-ecarte-pas-la-retraite-apres-sa-defaite-contre-doumbe_AV-202612290150.html",
+      "published_at": "2026-12-29T07:52:51+00:00"
     },
     {
       "publisher": "Boxemag",
@@ -301,24 +325,6 @@
       "published_at": "2026-12-24T16:14:14+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "Doumbé vs Jake Paul: à quelle heure, sur quelle chaîne et à quel prix regarder le combat?",
-      "url": "https://boxemag.ouest-france.fr/boxe/doumbe-vs-jake-paul-a-quelle-heure-sur-quelle-chaine-et-a-quel-prix-regarder-le-combat/",
-      "published_at": "2026-12-24T12:14:22+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Jake Paul conteste la balance après avoir dépassé la limite de poids pour son combat avec Cedric Doumbe",
-      "url": "https://boxemag.ouest-france.fr/boxe/jake-paul-conteste-la-balance-apres-avoir-depasse-la-limite-de-poids-pour-son-combat-avec-cedric-doumbe/",
-      "published_at": "2026-12-24T10:06:53+00:00"
-    },
-    {
-      "publisher": "Boxemag",
-      "title": "Combien va toucher Cédric Doumbé pour le combat contre jake Paul ?",
-      "url": "https://boxemag.ouest-france.fr/boxe/combien-va-toucher-cedric-doumbe-pour-le-combat-contre-jake-paul/",
-      "published_at": "2026-12-24T09:19:38+00:00"
-    },
-    {
       "publisher": "FFBoxe",
       "title": "Narymane Benloucif Berche veut créer la surprise",
       "url": "https://www.ffboxe.com/narymane-benloucif-berche-veut-creer-la-surprise/",
@@ -353,12 +359,6 @@
       "title": "Jake Paul - Cédric Doumbé : à quelle heure et sur quelle chaîne TV regarder le combat de boxe en direct ?",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-paul-cedric-doumbe-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-le-combat-de-boxe-en-direct_AN-202612240011.html",
       "published_at": "2026-12-24T05:10:00+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Jake Paul vs. Cédric Doumbé : comment et à quelle heure regarder le combat de ce 24 décembre 2026 ?",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-paul-vs-cedric-doumbe-comment-et-a-quelle-heure-regarder-le-combat-de-ce-24-decembre-2026_AB-202612240008.html",
-      "published_at": "2026-12-24T04:20:00+00:00"
     }
   ],
   "unavailable_feeds": []
