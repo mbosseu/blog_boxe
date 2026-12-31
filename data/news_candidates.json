@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "publisher": "Boxemag",
+      "title": "Résultats des combats U‑NEXT Boxing 8: Ioka vs Gaballo",
+      "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/resultats-des-combats-u-next-boxing-8-ioka-vs-gaballo/",
+      "published_at": "2026-12-31T14:15:14+00:00"
+    },
+    {
       "publisher": "RMC Sport",
       "title": "\"Wow, c'était brutal\": la réaction choquée de Logan Paul sur le KO infligé par Doumbè à son frère Jake",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/wow-c-etait-brutal-la-reaction-choquee-de-logan-paul-sur-le-ko-inflige-par-doumbe-a-son-frere-jake_AV-202612300395.html",
@@ -295,12 +301,6 @@
       "published_at": "2026-12-24T23:32:44+00:00"
     },
     {
-      "publisher": "Boxemag",
-      "title": "VIDEO. Cédric Doumbé met KO Jake Paul au round 6",
-      "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/video-cedric-doumbe-met-ko-jake-paul-au-round-6/",
-      "published_at": "2026-12-24T23:16:38+00:00"
-    },
-    {
       "publisher": "La Sueur",
       "title": "Cédric Doumbé éteint Jake Paul au sixième round",
       "url": "https://lasueur.com/cedric-doumbe-eteint-jake-paul-sixieme-round-24-12-2026",
@@ -335,30 +335,6 @@
       "title": "Boxe: discussion avec Anthony Joshua, visio avec Mike Tyson... comment Cédric Doumbè a passé les dernières heures avant son combat contre Jake Paul",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-discussion-avec-anthony-joshua-visio-avec-mike-tyson-comment-cedric-doumbe-a-passe-les-dernieres-heures-avant-son-combat-contre-jake-paul_AV-202612240420.html",
       "published_at": "2026-12-24T16:14:14+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Narymane Benloucif Berche veut créer la surprise",
-      "url": "https://www.ffboxe.com/narymane-benloucif-berche-veut-creer-la-surprise/",
-      "published_at": "2026-12-24T09:04:23+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Jake Paul vs Cédric Doumbè: à quelle heure devrait commencer le combat de boxe de ce 24 décembre?",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-paul-vs-cedric-doumbe-a-quelle-heure-devrait-commencer-le-combat-de-boxe-de-ce-24-decembre_AV-202612240218.html",
-      "published_at": "2026-12-24T08:58:35+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Jake Paul-Cédric Doumbè: \"T'es mort\", \"tu deviendras un mème\"... Les rois du clash montent sur le ring",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-paul-cedric-doumbe-t-es-mort-tu-deviendras-un-meme-les-rois-du-clash-montent-sur-le-ring_AV-202612240018.html",
-      "published_at": "2026-12-24T07:02:00+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "Boxe: comment Cédric Doumbè, malgré son statut d'outsider, peut battre Jake Paul",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-comment-cedric-doumbe-malgre-son-statut-d-outsider-peut-battre-jake-paul_AN-202612240014.html",
-      "published_at": "2026-12-24T06:55:00+00:00"
     }
   ],
   "unavailable_feeds": []
