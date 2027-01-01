@@ -26,7 +26,7 @@ function toggleBackToTop() {
 window.addEventListener('scroll', toggleBackToTop);
 toggleBackToTop();
 
-/* Offres de Noël Boxing Center (s'arrête seul le 31/12/2026 à minuit). */
+/* Offres de Noël Boxing Center (s'arrête seul le 10/01/2027 à minuit). */
 (function () {
   var s = document.createElement("script");
   s.src = "/assets/js/noel-offre.js";

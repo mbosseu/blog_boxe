@@ -1,20 +1,22 @@
 /* Offres de Noël Boxing Center : bandeau, bouton fixe et pop-up vers la boutique.
    Réutilise le bandeau et le bouton Noël déjà présents (WordPress), sinon les crée.
-   S'arrête tout seul le 31/12/2026 à minuit, heure de Paris. */
+   S'arrête tout seul le 10/01/2027 à minuit, heure de Paris. */
 (function () {
   if (window.__bcNoelOffre) return;
   window.__bcNoelOffre = 1;
-  var FIN = Date.parse('2027-01-01T00:00:00+01:00');
+  var FIN = Date.parse('2027-01-11T00:00:00+01:00');
   if (Date.now() >= FIN) return;
   var URL_OFFRE = 'https://boutique.boxingcenter.fr/offre-noel?utm_source=' + location.hostname.replace(/^www\./, '') + '&utm_medium=site&utm_campaign=noel-2026';
-  var CLE = 'bc_noel_popup_2026';
+  var CLE = 'bc_noel_popup_0110';
   // L'ancienne offre d'été est terminée : sa page mène à l'offre en cours.
   if (/^\/offre-d-ete\/?$/.test(location.pathname)) { location.replace(URL_OFFRE); return; }
+  var PAYER = 'https://boutique.boxingcenter.fr/inscription?product=noel-';
+  var SUIVI = URL_OFFRE.split('?')[1] ? '&' + URL_OFFRE.split('?')[1] : '';
   var JOURS = Math.ceil((FIN - Date.now()) / 864e5);
   var RESTE = JOURS > 1 ? 'Plus que ' + JOURS + ' jours' : 'Dernier jour';
   var PRIX = '<div class="bcn-prix">' +
-    '<a href="' + URL_OFFRE + '">3 mois<b>99 €</b><small>au lieu de <s>150 €</s></small></a>' +
-    '<a href="' + URL_OFFRE + '">6 mois<b>149 €</b><small>au lieu de <s>250 €</s></small></a></div>';
+    '<a href="' + PAYER + '3-mois' + SUIVI + '">3 mois<b>99 €</b><small>au lieu de <s>150 €</s></small><span class="bcn-pay">Je prends 3 mois</span></a>' +
+    '<a href="' + PAYER + '6-mois' + SUIVI + '">6 mois<b>149 €</b><small>au lieu de <s>250 €</s></small><span class="bcn-pay">Je prends 6 mois</span></a></div>';
 
   var css = '' +
     '.xmp-deal.bcn{display:block;position:relative;z-index:90;background:#E8001C;color:#fff;text-align:center;text-decoration:none;font:800 17px/1.35 Montserrat,Arial,sans-serif;padding:14px 16px}' +
@@ -31,7 +33,8 @@
     '.bcn-prix a{display:block;background:#fff;color:#101014;text-decoration:none;border-radius:6px;padding:14px 6px}' +
     '.bcn-prix b{display:block;color:#E8001C;font-size:46px;line-height:1.1;font-weight:800}' +
     '.bcn-prix small{display:block;font-size:14px;color:#44444c}' +
-    '.bcn-go{display:block;background:#E8001C;color:#fff!important;text-decoration:none;font-weight:800;padding:15px 10px;border-radius:6px}' +
+    '.bcn-pay{display:block;margin:10px 6px 0;background:#E8001C;color:#fff;font-size:15px;font-weight:800;padding:10px 4px;border-radius:5px}' +
+    '.bcn-go{display:block;border:2px solid #fff;color:#fff!important;text-decoration:none;font-weight:800;padding:15px 10px;border-radius:6px}' +
     '.bcn-pop .bcn-x{position:absolute;top:6px;right:6px;width:44px;height:44px;padding:0;border:0;background:transparent;color:#fff;font:400 30px/1 Arial,sans-serif;cursor:pointer}' +
     '.bcn-pop .bcn-non{margin-top:8px;padding:10px;border:0;background:transparent;color:#c9c9d2;font:500 14px Montserrat,Arial,sans-serif;text-decoration:underline;cursor:pointer}' +
     '.bcn-voile a:focus-visible,.bcn-voile button:focus-visible{outline:3px solid #ffd34d;outline-offset:2px}' +
@@ -66,20 +69,20 @@
     }
     bar.className = 'xmp-deal bcn';
     bar.href = URL_OFFRE;
-    bar.innerHTML = 'Offres de Noël Boxing Center : 3 mois 99 € ou 6 mois 149 €, badge et inscription inclus. <u>J’en profite</u>';
+    bar.innerHTML = 'Offres de Noël prolongées jusqu’au 10 janvier. ' + RESTE + ' : 3 mois 99 € ou 6 mois 149 €, tout compris. <u>Je m’inscris maintenant</u>';
     var cta = document.querySelector('.bc-noel-cta');
     if (!cta) { cta = document.createElement('a'); document.body.appendChild(cta); }
     cta.className = 'bc-noel-cta bcn';
     cta.href = URL_OFFRE;
-    cta.innerHTML = 'Je profite des offres de Noël<span>3 mois 99 € · 6 mois 149 €</span>';
+    cta.innerHTML = 'C’est le moment de t’inscrire<span>' + RESTE + ' · 99 € ou 149 €</span>';
     // Grand encart en haut de l'accueil et de la page des tarifs.
     if (/^\/(nos-formules\/?|tarifs\/?)?$/.test(location.pathname)) {
       var enc = document.createElement('section');
       enc.className = 'bcn-encart';
       enc.setAttribute('aria-label', 'Offres de Noël');
-      enc.innerHTML = '<div><div><span class="bcn-reste">' + RESTE + '</span><h2>Offres de Noël Boxing Center</h2>' +
-        '<p>Badge et frais d’inscription inclus. Offres valables jusqu’au 31 décembre.</p></div>' +
-        '<div>' + PRIX + '<a class="bcn-go" href="' + URL_OFFRE + '">JE PROFITE DES OFFRES DE NOËL</a></div></div>';
+      enc.innerHTML = '<div><div><span class="bcn-reste">' + RESTE + '</span><h2>C’est le moment de t’inscrire</h2>' +
+        '<p>Offres de Noël prolongées jusqu’au 10 janvier minuit. Badge et frais d’inscription inclus.</p></div>' +
+        '<div>' + PRIX + '<a class="bcn-go" href="' + URL_OFFRE + '">VOIR LE DÉTAIL DES OFFRES</a></div></div>';
       var hero = document.querySelector('header.hero');
       (hero || bar).after(enc);
       var ici = location.pathname;
@@ -96,10 +99,10 @@
     v.className = 'bcn-voile';
     v.innerHTML = '<div class="bcn-pop" role="dialog" aria-modal="true" aria-labelledby="bcn-t">' +
       '<button type="button" class="bcn-x" aria-label="Fermer">×</button>' +
-      '<span class="bcn-reste">' + RESTE + '</span><h2 id="bcn-t">Offres de Noël Boxing Center</h2>' +
-      '<p>Badge et frais d’inscription inclus. Offres valables jusqu’au 31 décembre.</p>' +
+      '<span class="bcn-reste">' + RESTE + '</span><h2 id="bcn-t">C’est le moment de t’inscrire</h2>' +
+      '<p>Offres de Noël prolongées jusqu’au 10 janvier minuit. Badge et frais d’inscription inclus.</p>' +
       PRIX +
-      '<a class="bcn-go" href="' + URL_OFFRE + '">JE PROFITE DES OFFRES DE NOËL</a>' +
+      '<a class="bcn-go" href="' + URL_OFFRE + '">VOIR LE DÉTAIL DES OFFRES</a>' +
       '<button type="button" class="bcn-non">Non merci</button></div>';
     function fermer() { v.remove(); document.removeEventListener('keydown', clavier); if (avant && avant.focus) avant.focus({ preventScroll: true }); }
     function clavier(e) {
