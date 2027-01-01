@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "publisher": "FFBoxe",
+      "title": "Bonne et heureuse année 2027",
+      "url": "https://www.ffboxe.com/bonne-et-heureuse-annee-2027/",
+      "published_at": "2027-01-01T16:47:51+00:00"
+    },
+    {
       "publisher": "Boxemag",
       "title": "Résultats des combats U‑NEXT Boxing 8: Ioka vs Gaballo",
       "url": "https://boxemag.ouest-france.fr/resultat/boxe-resultat/resultats-des-combats-u-next-boxing-8-ioka-vs-gaballo/",
@@ -155,18 +161,6 @@
       "title": "Boxe: énorme Cédric Doumbè! Le Français met KO Jake Paul sur un terrible crochet du gauche au 6e round",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_LN-202612240205.html",
       "published_at": "2026-12-25T19:30:46+00:00"
-    },
-    {
-      "publisher": "RMC Sport",
-      "title": "\"Mayweather, je vais le défoncer\": la blague osée de Cédric Doumbè après sa victoire contre Jake Paul",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/mayweather-je-vais-le-defoncer-la-blague-osee-de-cedric-doumbe-apres-sa-victoire-contre-jake-paul_AV-202612250263.html",
-      "published_at": "2026-12-25T18:13:57+00:00"
-    },
-    {
-      "publisher": "FFBoxe",
-      "title": "Narymane Benloucif Berche s'incline devant une grande championne",
-      "url": "https://www.ffboxe.com/narymane-benloucif-berche-sincline-devant-une-tres-grande-championne/",
-      "published_at": "2026-12-25T17:15:05+00:00"
     }
   ],
   "unavailable_feeds": []
